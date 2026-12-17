@@ -34,7 +34,7 @@ UPOS: manual native
 XPOS: not available
 Features: manual native
 Relations: manual native
-Contributors: Toska, Marsidaa Talamo, Luigi
+Contributors: Toska, Marsida and Talamo, Luigi
 Contributing: here
 Contact: m_a_r_c_y_94@hotmail.com
 ===============================================================================
