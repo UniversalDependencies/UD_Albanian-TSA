@@ -8,6 +8,9 @@ The UD Treebank for Standard Albanian (TSA) is a small treebank that consists of
 This treebank was created by Marsida Toska at Uppsala University under the supervision of Joakim Nivre.
 
 # Changelog
+* 2026-12-17 (not yet released)
+  * Added MWT for two sentences
+
 * 2020-08-03 v2.8
   * Adding "case" in the morphological features of pronouns and fixing the erronous NOUN-tag of a verb ("ekziston")
 
@@ -31,7 +34,7 @@ UPOS: manual native
 XPOS: not available
 Features: manual native
 Relations: manual native
-Contributors: Toska, Marsida
+Contributors: Toska, Marsidaa Talamo, Luigi
 Contributing: here
 Contact: m_a_r_c_y_94@hotmail.com
 ===============================================================================

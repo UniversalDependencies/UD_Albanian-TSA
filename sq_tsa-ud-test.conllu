@@ -825,40 +825,42 @@
 
 # sent_id = as-test-47
 # text = Paragjykimet s'i përshtaten me lehtësi informacionit ose përvojave të reja.
-1	Paragjykimet	paragjykim	NOUN	_	Case=Nom|Definite=Def|Gender=Masc|Number=Plur	4	nsubj	_	_
-2	s'	s'	PART	_	Polarity=Neg	4	advmod	_	SpaceAfter=No
-3	i	i	PRON	_	Case=Dat|Gender=Masc|Number=Sing	4	expl	_	_
-4	përshtaten	përshtat	VERB	_	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|Voice=Act	0	root	_	_
-5	me	me	ADP	_	_	6	case	_	_
-6	lehtësi	lehtësi	NOUN	_	Case=Acc|Definite=Ind|Gender=Fem|Number=Sing	4	obl	_	_
-7	informacionit	informacion	NOUN	_	Case=Dat|Definite=Def|Gender=Masc|Number=Sing	4	obj	_	_
-8	ose	ose	CCONJ	_	_	9	cc	_	_
-9	përvojave	përvojë	NOUN	_	Case=Dat|Definite=Def|Gender=Fem|Number=Plur	7	conj	_	_
-10	të	i	DET	_	Gender=Fem	11	det:adj	_	_
-11	reja	ri	ADJ	_	Gender=Fem|Number=Plur	9	amod	_	SpaceAfter=No
-12	.	.	PUNCT	_	_	4	punct	_	_
+1	Paragjykimet	paragjykim	NOUN	_	Case=Nom|Definite=Def|Gender=Fem|Number=Plur	4	nsubj	_	TokenRange=0:12
+2-3	s'i	_	_	_	_	_	_	_	TokenRange=13:16
+2	së	së	SCONJ	_	_	4	mark	_	_
+3	i	i	PRON	_	Case=Acc|Gender=Masc|Number=Sing|Person=3|PronType=Prs	4	expl	_	_
+4	përshtaten	përshtate	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	TokenRange=17:27
+5	me	me	ADP	_	_	6	case	_	TokenRange=28:30
+6	lehtësi	lehtës	NOUN	_	Case=Acc|Definite=Ind|Gender=Fem|Number=Sing	4	obl	_	TokenRange=31:38
+7	informacionit	informacion	NOUN	_	Case=Gen|Definite=Def|Gender=Masc|Number=Sing	4	obj	_	TokenRange=39:52
+8	ose	ose	CCONJ	_	_	9	cc	_	TokenRange=53:56
+9	përvojave	përvojë	NOUN	_	Case=Gen|Definite=Def|Gender=Fem|Number=Plur	7	conj	_	TokenRange=57:66
+10	të	të	DET	_	Case=Acc|Gender=Fem|Number=Plur|PronType=Art	11	det:adj	_	TokenRange=67:69
+11	reja	re	ADJ	_	Case=Acc|Degree=Pos|Gender=Fem|Number=Plur	9	amod	_	SpaceAfter=No|TokenRange=70:74
+12	.	.	PUNCT	_	_	4	punct	_	SpaceAfter=No|TokenRange=74:75
 
 # sent_id = as-test-48
 # text = Ky lloj i familjes është i përhapur në vendet ku femrat kanë burime për t'i rritur fëmijët.
-1	Ky	ky	PRON	_	Case=Nom|Gender=Masc|Number=Sing|PronType=Dem	2	det	_	_
-2	lloj	lloj	NOUN	_	Case=Gen|Definite=Def|Gender=Fem|Number=Sing	7	nsubj	_	_
-3	i	i	DET	_	Gender=Masc	4	det	_	_
-4	familjes	familje	NOUN	_	Case=Gen|Definite=Def|Gender=Fem|Number=Sing	2	nmod:poss	_	_
-5	është	jam	AUX	_	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|Voice=Act	7	cop	_	_
-6	i	i	DET	_	Gender=Masc	7	det:adj	_	_
-7	përhapur	përhapur	ADJ	_	Gender=Masc|Number=Sing|VerbForm=Part	0	root	_	_
-8	në	në	ADP	_	_	9	case	_	_
-9	vendet	vend	NOUN	_	Case=Acc|Definite=Def|Gender=Fem|NounType=Het|Number=Plur	7	nmod	_	_
-10	ku	ku	ADV	_	_	12	mark	_	_
-11	femrat	femër	NOUN	_	Case=Nom|Definite=Def|Gender=Fem|Number=Plur	12	nsubj	_	_
-12	kanë	kam	VERB	_	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|Voice=Act	9	advcl	_	_
-13	burime	burim	NOUN	_	Case=Acc|Definite=Ind|Gender=Fem|Number=Plur	12	obj	_	_
-14	për	për	ADP	_	_	17	mark	_	_
-15	t'	t'	PART	_	_	17	mark	_	SpaceAfter=No
-16	i	i	PRON	_	Case=Acc|Gender=Masc|Number=Plur|PronType=Emp	17	expl	_	_
-17	rritur	rris	VERB	_	Aspect=Perf|Tense=Past|VerbForm=Inf|Voice=Act	12	advcl	_	_
-18	fëmijët	fëmijë	NOUN	_	Case=Acc|Definite=Ind|Gender=Fem|Number=Plur	17	obj	_	SpaceAfter=No
-19	.	.	PUNCT	_	_	7	punct	_	_
+1	Ky	ky	PRON	_	Case=Nom|Gender=Masc|Number=Sing|PronType=Dem	2	det	_	TokenRange=0:2
+2	lloj	lloj	NOUN	_	Case=Nom|Definite=Ind|Gender=Masc|Number=Sing	7	nsubj	_	TokenRange=3:7
+3	i	i	DET	_	Gender=Masc|Number=Sing	4	det	_	TokenRange=8:9
+4	familjes	familje	NOUN	_	Case=Gen|Definite=Def|Gender=Fem|Number=Sing	2	nmod:poss	_	TokenRange=10:18
+5	është	jam	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	7	cop	_	TokenRange=19:24
+6	i	i	DET	_	Case=Nom|Gender=Masc|Number=Sing|PronType=Art	7	det:adj	_	TokenRange=25:26
+7	përhapur	përhapur	ADJ	_	Case=Nom|Degree=Pos|Gender=Masc|Number=Sing	0	root	_	TokenRange=27:35
+8	në	në	ADP	_	_	9	case	_	TokenRange=36:38
+9	vendet	vend	NOUN	_	Case=Acc|Definite=Def|Gender=Fem|Number=Plur	7	obl	_	TokenRange=39:45
+10	ku	ku	ADV	_	_	13	advmod	_	TokenRange=46:48
+11	femrat	femrë	NOUN	_	Case=Acc|Definite=Def|Gender=Fem|Number=Plur	13	nsubj	_	TokenRange=49:55
+12	kanë	kam	AUX	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	13	cop	_	TokenRange=56:60
+13	burime	burime	NOUN	_	Case=Acc|Definite=Ind|Gender=Fem|Number=Sing	7	conj	_	TokenRange=61:67
+14	për	për	PART	_	_	17	mark	_	TokenRange=68:71
+15-16	t'i	_	_	_	_	_	_	_	TokenRange=72:75
+15	të	të	PART	_	_	17	mark	_	_
+16	i	i	PRON	_	Case=Acc|Gender=Masc|Number=Sing|Person=3|PronType=Prs	17	expl	_	_
+17	rritur	rritur	VERB	_	VerbForm=Part	13	advcl	_	TokenRange=76:82
+18	fëmijët	fëmijë	NOUN	_	Case=Acc|Definite=Def|Gender=Fem|Number=Plur	17	obj	_	SpaceAfter=No|TokenRange=83:90
+19	.	.	PUNCT	_	_	7	punct	_	SpaceAfter=No|TokenRange=90:91
 
 # sent_id = as-test-49
 # text = Kjo dispozitë duhet të zbatohet në mënyrë të plotë ndaj cilitdo person.
